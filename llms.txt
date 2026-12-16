@@ -1,19 +1,25 @@
-# Mateo Rojas — Co-founder & CEO de Órbita · Full Stack Developer & Analista de Sistemas
+# Mateo Rojas — Technical Project Manager de IA · Co-founder & CEO de Órbita · Full Stack Developer
 
 ## Quién soy
-Soy Mateo Rojas, cofundador y CEO de Órbita (https://orbita.site), desarrollador Full Stack y Analista de Sistemas de Puerto Iguazú, Misiones, Argentina.
+Soy Mateo Rojas, de Puerto Iguazú, Misiones, Argentina. Mi especialización es la inteligencia artificial.
+Desde diciembre de 2026 soy Technical Project Manager en Legalcasos (https://www.legalcasos.com), una plataforma legal de España
+especializada en reclamaciones: lidero la automatización de procesos con IA, con flujos y agentes en n8n integrados con Salesforce
+y otros sistemas de la empresa (jornada completa, remoto).
+Además soy cofundador y CEO de Órbita (https://orbita.site), desarrollador Full Stack y Analista de Sistemas.
 Construyo sistemas web completos de principio a fin: desde el relevamiento de requerimientos hasta el deploy en producción.
 También me desempeño como docente de Ciencia de Datos e Inteligencia Artificial a nivel terciario.
 
 ## Especialización
+- Automatización de procesos con IA: flujos y agentes en n8n, MCP, asistentes con OpenAI, Gemini y Groq
+- Integraciones con Salesforce, CRMs, WhatsApp Business API y APIs REST
+- Gestión técnica de proyectos, del requisito al despliegue
 - Desarrollo de sistemas full-stack con Angular, Laravel, React y NestJS
-- Integración de inteligencia artificial en sistemas de gestión reales
 - Diseño de APIs REST con autenticación JWT
 - Despliegue con Docker y plataformas cloud (Vercel, Supabase, Cloudflare)
 - Análisis funcional y relevamiento de requerimientos
 
 ## Proyectos destacados
-- Órbita (https://orbita.site, desde mayo de 2026): plataforma de tiendas online con catálogo, stock y pedidos
+- Órbita (https://orbita.site, desde abril de 2026): plataforma de tiendas online con catálogo, stock y pedidos
   en un solo panel, sin comisiones por venta, con dominio propio y Orbi, un asistente con IA. La cofundé y la dirijo
   como CEO, junto a Alexander Ibarra (CPO) y Alan Vega (CTO).
   Stack: Next.js 16, React 19, NestJS, Prisma, Supabase, Google Cloud Run, Vercel, Cloudflare R2.
@@ -32,7 +38,8 @@ Frontend: HTML5, CSS3, JavaScript, TypeScript, Angular 17, React, Next.js, SASS,
 Backend: Laravel 12, PHP, Node.js, NestJS, Python, Java, Rust
 Bases de datos: MySQL, PostgreSQL, Firebase, Supabase
 DevOps: Docker, Git, GitHub, Vercel, Cloudflare
-IA: integración de modelos GPT, Groq, automatización con n8n, MCP
+IA y automatización: n8n (flujos y agentes), OpenAI, Gemini, Groq, MCP, Python, Pandas
+Integraciones: Salesforce, WhatsApp Business API, Mercado Pago, webhooks, APIs REST
 
 ## Contacto
 - Web: https://mateorojas.com.ar
