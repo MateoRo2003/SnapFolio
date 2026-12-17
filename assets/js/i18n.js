@@ -231,7 +231,6 @@
     "ACTIVIDAD EN GITHUB": "GITHUB ACTIVITY",
     "CURSOS Y CERTIFICADOS": "COURSES & CERTIFICATES",
     "Curso": "Course",
-    "Automatización de workflows (n8n)": "Workflow automation (n8n)",
     "Mateo Rojas — Project Manager de IA y Desarrollador Full Stack | Portfolio": "Mateo Rojas — AI Project Manager & Full Stack Developer | Portfolio",
     "PROJECT MANAGER DE IA EN LEGALCASOS ↗": "AI PROJECT MANAGER AT LEGALCASOS ↗",
     "IA Y AUTOMATIZACIÓN": "AI & AUTOMATION",
