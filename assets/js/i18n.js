@@ -287,7 +287,7 @@
     "MODALIDAD": "WORK MODE",
     "Remoto, híbrido o presencial": "Remote, hybrid or on-site",
     "IDIOMAS": "LANGUAGES",
-    "Español nativo · Portugués intermedio · Inglés técnico (lectura)": "Spanish (native) · Portuguese (intermediate) · English (technical reading)",
+    "Español nativo · Portugués intermedio · Inglés intermedio (B1)": "Spanish (native) · Portuguese (intermediate) · English (intermediate, B1)",
     "DESCARGAR CV (PDF)": "DOWNLOAD CV (PDF)",
     "VER CV EN EL NAVEGADOR": "VIEW CV IN THE BROWSER",
     "EN POCAS PALABRAS": "IN A NUTSHELL",
